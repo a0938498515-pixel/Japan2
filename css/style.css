@@ -2,14 +2,12 @@
     box-sizing: border-box;
 }
 
-/* Змінні для кольорів */
 :root {
     --bg-color: #000000;
     --text-color: #d1d1d1;
     --accent-color: #bc4b51;
 }
 
-/* Включаємо нативну плавну навігацію для сучасних браузерів */
 @view-transition {
     navigation: auto;
 }
@@ -20,15 +18,12 @@ body {
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    /* Это создаст эффект 'продолжения' при скролле */
     color: var(--text-color);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
     animation: pageFadeIn 0.8s ease-in-out;
 }
-
-/* Анімація появи всієї сторінки */
 @keyframes pageFadeIn {
     from {
         opacity: 0;
@@ -41,9 +36,9 @@ body {
 
 a {
     color: #fff;
-    /* Робимо колір посилань білим */
+ 
     text-decoration: none;
-    /* Прибираємо підкреслення */
+ 
 }
 
 header {
@@ -108,7 +103,6 @@ header p {
 nav {
     display: flex;
     gap: 40px;
-    /* Расстояние между 'Про нас' и 'Контакти' */
 }
 
 nav a {
@@ -131,14 +125,11 @@ nav a:hover {
 
 .social-icons img {
     width: 22px;
-    /* Увеличиваем размер иконок (кроме логотипа) */
     height: auto;
 }
 
-/* Стилі для кнопки "Більше" */
 .btn-more {
     display: inline-flex;
-    /* Використовуємо inline-flex для центрування тексту та застосування flex-властивостей */
     align-items: center;
     justify-content: center;
     width: 320px;
@@ -148,24 +139,16 @@ nav a:hover {
     font-family: 'Literata', serif;
     font-weight: 400;
     font-size: 1.45rem;
-    /* Рамка як у хедера */
     background-color: rgba(255, 255, 255, 0.1);
-    /* Фон як у хедера */
     border-radius: 35px;
-    /* Корекція радіусу під новий розмір */
     backdrop-filter: blur(5px);
-    /* Ефект розмиття як у хедера */
     z-index: 10;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-    /* Плавний перехід при наведенні */
     margin-top: -80px;
-    /* Піднімаємо кнопку вище, щоб вона була ближче до зображень */
     align-self: flex-end;
-    /* Переміщуємо в праву частину */
     margin-right: 120px;
 }
 
-/* Збільшення заголовка "Японія" */
 .hero .japan {
     font-family: 'Nobile', sans-serif;
     font-size: 110px;
@@ -174,7 +157,6 @@ nav a:hover {
     opacity: 0.7;
 }
 
-/* Збільшення та вирівнювання зображень у Hero-секції */
 .hero-images {
     display: flex;
     gap: 20px;
@@ -199,7 +181,6 @@ nav a:hover {
     border-color: rgba(255, 255, 255, 0.4);
 }
 
-/* Стилізація заголовка "Про тур" */
 .about {
     display: flex;
     align-items: center;
@@ -217,7 +198,6 @@ nav a:hover {
     flex: 1;
     height: 1px;
     background-color: #808080;
-    /* Сіра лінія */
     margin: 0 20px;
 }
 
@@ -287,10 +267,7 @@ nav a:hover {
     transform: scale(1.02);
 }
 
-/* ===== ГАЛЕРЕЯ (ЩО ВХОДИТЬ) ===== */
-
 .gallery {
-    /* Фон тепер береться з body */
     padding: 100px 100px 50px;
 }
 
@@ -317,10 +294,8 @@ nav a:hover {
 .gallery-content {
     display: flex;
     justify-content: center;
-    /* Смещаем блоки к центру */
     align-items: flex-start;
     gap: 500px;
-    /* Увеличиваем расстояние между формой и иконками */
 }
 
 .benefits {
@@ -341,16 +316,12 @@ nav a:hover {
 
 .benefits figure {
     margin: 0;
-    /* Убираем стандартные отступы браузера */
 }
 
 .benefits figure img {
     width: 300px;
-    /* Увеличиваем ширину картинок */
     height: auto;
 }
-
-/* ===== СЕКЦИЯ ===== */
 
 .services {
     background: #000;
@@ -360,18 +331,12 @@ nav a:hover {
     font-family: 'Georgia', serif;
 }
 
-/* Заголовок */
-
-/* ===== ОБЩИЙ КОНТЕЙНЕР ===== */
-
 .about-content-wrapper {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
     gap: 80px;
 }
-
-/* ===== ТЕКСТ СЛЕВА ===== */
 
 .tour-description-text {
     width: 38%;
@@ -391,8 +356,6 @@ nav a:hover {
     color: #c8c54a;
 }
 
-/* ===== TIMELINE ===== */
-
 .timeline-section-in-about {
     width: 42%;
     position: relative;
@@ -405,8 +368,6 @@ nav a:hover {
     gap: 70px;
 }
 
-/* Вертикальная линия */
-
 .timeline-line {
     position: absolute;
     left: 50%;
@@ -417,16 +378,12 @@ nav a:hover {
     transform: translateX(-50%);
 }
 
-/* ===== ЭЛЕМЕНТ ===== */
-
 .timeline-item {
     display: flex;
     align-items: center;
     justify-content: center;
     position: relative;
 }
-
-/* Точки */
 
 .timeline-dot {
     width: 28px;
@@ -437,8 +394,6 @@ nav a:hover {
     z-index: 2;
     flex-shrink: 0;
 }
-
-/* ===== ТЕКСТ ===== */
 
 .timeline-text {
     width: 140px;
@@ -456,8 +411,6 @@ nav a:hover {
     color: #c8c54a;
 }
 
-/* ===== ЛЕВЫЙ БЛОК ===== */
-
 .left-item {
     justify-content: flex-start;
     gap: 25px;
@@ -466,8 +419,6 @@ nav a:hover {
 .left-item .timeline-images {
     margin-left: 20px;
 }
-
-/* ===== ПРАВЫЙ БЛОК ===== */
 
 .right-item {
     justify-content: flex-end;
@@ -478,15 +429,11 @@ nav a:hover {
     margin-right: 20px;
 }
 
-/* ===== ИЗОБРАЖЕНИЯ ===== */
-
 .timeline-images {
     position: relative;
     width: 200px;
     height: 160px;
 }
-
-/* Основные фото */
 
 .img-main,
 .img-main-bottom,
@@ -496,8 +443,6 @@ nav a:hover {
     object-fit: cover;
     border-radius: 10px;
 }
-
-/* Фото поверх */
 
 .img-overlap,
 .img-overlap-bottom {
@@ -510,8 +455,6 @@ nav a:hover {
     bottom: -10px;
     transform: rotate(8deg);
 }
-
-/* ===== АДАПТИВ ===== */
 
 @media (max-width: 1100px) {
 
@@ -566,11 +509,8 @@ nav a:hover {
     }
 }
 
-/* ===== ФУТЕР ===== */
-
 .footer {
     background-color: transparent;
-    /* Убираем серый оттенок футера */
     backdrop-filter: blur(10px);
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     padding: 60px 100px 30px;
