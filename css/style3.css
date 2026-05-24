@@ -1,0 +1,90 @@
+/* Унікальні стилі для сторінки Гідів */
+
+.guides-section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.guide-profile {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: guideFadeIn 1s ease-out forwards;
+}
+
+@keyframes guideFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.guide-profile:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.guide-image {
+    position: relative;
+    flex: 1;
+    max-width: 450px;
+}
+
+.guide-image img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 25px;
+    z-index: 2;
+    position: relative;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+.guide-frame {
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    right: -25px;
+    bottom: -25px;
+    border: 2px solid #bc4b51;
+    border-radius: 25px;
+    z-index: 1;
+    transition: all 0.4s ease;
+}
+
+.guide-profile:hover .guide-frame {
+    transform: translate(-10px, -10px);
+    border-color: #c8c54a;
+}
+
+.guide-info {
+    flex: 1.2;
+    font-family: 'Literata', serif;
+}
+
+.guide-name {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 3.5rem;
+    color: #c8c54a;
+    margin-bottom: 5px;
+}
+
+.guide-specialty {
+    color: #bc4b51;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.guide-bio {
+    color: #d1d1d1;
+    line-height: 1.8;
+    font-size: 1.15rem;
+}

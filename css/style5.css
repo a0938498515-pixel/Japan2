@@ -1,0 +1,95 @@
+/* Унікальні стилі для сторінки "Про компанію" */
+
+.company-hero {
+    text-align: center;
+    position: relative;
+    padding-bottom: 80px;
+}
+
+.enso-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(188, 75, 81, 0.2);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.company-main-title {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 64px;
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: 200;
+    letter-spacing: 5px;
+}
+
+.company-intro {
+    font-family: 'Literata', serif;
+    color: #c8c54a;
+    font-size: 1.2rem;
+    font-style: italic;
+}
+
+.company-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.history-block {
+    background: rgba(255, 255, 255, 0.02);
+    border-left: 3px solid #bc4b51;
+    padding: 50px;
+    margin-bottom: 80px;
+    backdrop-filter: blur(5px);
+    animation: cardAppear 1s ease-out forwards;
+}
+
+.section-subtitle {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 2.2rem;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.history-text p {
+    font-family: 'Literata', serif;
+    color: #d1d1d1;
+    line-height: 2;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.philosophy-card {
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    background: rgba(255, 255, 255, 0.01);
+    transition: all 0.3s ease;
+}
+
+.philosophy-card:hover {
+    background: rgba(188, 75, 81, 0.05);
+    border-color: #bc4b51;
+}
+
+.philosophy-card h3 {
+    font-family: 'Noto Serif SC', serif;
+    color: #c8c54a;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+}
+
+.philosophy-card p {
+    color: #a9a9a9;
+    line-height: 1.6;
+}

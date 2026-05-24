@@ -1,0 +1,96 @@
+.contacts-wrapper {
+    max-width: 1100px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    padding: 0 20px;
+}
+
+.contact-details-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    animation: cardAppear 0.8s ease-out;
+}
+
+.detail-group h3 {
+    font-family: 'Noto Serif SC', serif;
+    color: #bc4b51;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.detail-group p {
+    color: #d1d1d1;
+    font-family: 'Literata', serif;
+    font-size: 1.1rem;
+    margin: 5px 0;
+}
+
+.social-links-grid {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-btn {
+    padding: 10px 20px;
+    border: 1px solid rgba(200, 197, 74, 0.4);
+    border-radius: 15px;
+    font-size: 0.9rem;
+    color: #c8c54a;
+    transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+    background: rgba(200, 197, 74, 0.1);
+    transform: translateY(-3px);
+}
+
+.premium-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: cardAppear 1s ease-out;
+}
+
+.premium-form input,
+.premium-form textarea {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 18px;
+    color: #fff;
+    font-family: 'Literata', serif;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.premium-form input:focus,
+.premium-form textarea:focus {
+    border-color: #bc4b51;
+}
+
+.submit-glow {
+    background: #bc4b51;
+    color: white;
+    padding: 20px;
+    border: none;
+    border-radius: 15px;
+    font-family: 'Nobile', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(188, 75, 81, 0.3);
+    transition: all 0.3s;
+}
+
+.submit-glow:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 30px rgba(188, 75, 81, 0.5);
+}
